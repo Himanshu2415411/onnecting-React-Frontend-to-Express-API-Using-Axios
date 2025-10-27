@@ -1,0 +1,7 @@
+# Node.js server dependencies
+/server/node_modules
+
+# React client dependencies and build files
+/client/node_modules
+/client/dist
+/client/.vite
